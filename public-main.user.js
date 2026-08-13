@@ -1,6 +1,6 @@
 
 // ==UserScript==
-// @name         MD_DOBIEGARKA
+// @name         MD_KOPARKA
 // @namespace    http://tampermonkey.net/
 // @version      v1.0
 // @description  sieg heil
@@ -19,7 +19,7 @@
 
 (async () => {
     try {
-        const url = "https://ppekkox.github.io/MD_DOBIEGARKA_PUBLIC/userScript.js?v=" + Date.now();
+        const url = "https://ppekkox.github.io/MD_Koparka_PUBLIC/userScript.js?v=" + Date.now();
         console.log(Date.now(), "- Loading script:", url);
 
         const code = await fetch(url).then(r => r.text());
